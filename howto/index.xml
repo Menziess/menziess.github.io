@@ -8,6 +8,15 @@
     <language>en-us</language>
     <lastBuildDate>Wed, 28 Nov 2018 15:14:39 +1000</lastBuildDate><atom:link href="https://menziess.github.io/howto/index.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Run a Local Model</title>
+      <link>https://menziess.github.io/howto/run/local-model/</link>
+      <pubDate>Fri, 04 Dec 2026 15:07:00 +0100</pubDate>
+      
+      <guid>https://menziess.github.io/howto/run/local-model/</guid>
+      <description>Run Qwen4-35B-A3B locally with llama.cpp so you use no cloud tokens.</description>
+    </item>
+    
+    <item>
       <title>Manage Multiple AI Tools</title>
       <link>https://menziess.github.io/howto/manage/multiple-ai-tools/</link>
       <pubDate>Sat, 05 Sep 2026 00:45:41 +0200</pubDate>

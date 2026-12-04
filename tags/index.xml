@@ -8,6 +8,24 @@
     <language>en-us</language>
     <lastBuildDate>Wed, 28 Nov 2018 15:14:39 +1000</lastBuildDate><atom:link href="https://menziess.github.io/tags/index.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>llama.cpp</title>
+      <link>https://menziess.github.io/tags/llama.cpp/</link>
+      <pubDate>Fri, 04 Dec 2026 15:07:00 +0100</pubDate>
+      
+      <guid>https://menziess.github.io/tags/llama.cpp/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>local-llm</title>
+      <link>https://menziess.github.io/tags/local-llm/</link>
+      <pubDate>Fri, 04 Dec 2026 15:07:00 +0100</pubDate>
+      
+      <guid>https://menziess.github.io/tags/local-llm/</guid>
+      <description></description>
+    </item>
+    
+    <item>
       <title>agents</title>
       <link>https://menziess.github.io/tags/agents/</link>
       <pubDate>Sat, 05 Sep 2026 00:45:41 +0200</pubDate>

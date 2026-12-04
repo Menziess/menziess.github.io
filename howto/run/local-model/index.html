@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="x-ua-compatible" content="ie=edge">
+  <title>Run a Local Model - menziess blog</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  
+  <link href="https://fonts.googleapis.com/css?family=Montserrat:300,400,500,700|Lora:400,700|Fira+Code:300,400">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="mask-icon" href="/safari-pinned-tab.svg" color="#5bbad5">
+  <meta name="msvalidate.01" content="DF64D3472558D82FA059638FC476FF14">
+  <meta name="msapplication-TileColor" content="#603cba">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#000000">
+
+  
+  
+  
+    
+      
+      <script async src="https://www.googletagmanager.com/gtag/js?id=UA-157518256-1"></script>
+      <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'UA-157518256-1');
+      </script>
+    
+  
+
+  
+  
+  <link rel="stylesheet" href="/css/style.min.b4f1391d3bcccc695f42caa9da7c92b8738667b18c73d3784e61b89718ef6075.css">
+  
+
+  
+<link rel="stylesheet" href="/css/post-date.css">
+<link rel="stylesheet" href="/css/content-width.css">
+
+  <link rel="stylesheet" href="/css/theme-mode.css">
+
+</head>
+
+<body class='page page-default-single'>
+  <div id="main-menu-mobile" class="main-menu-mobile">
+  <ul>
+    
+    
+    <li class="menu-item-home">
+      <a href="/">
+        <span>Home</span>
+      </a>
+    </li>
+    
+    <li class="menu-item-posts">
+      <a href="/howto/">
+        <span>Posts</span>
+      </a>
+    </li>
+    
+    <li class="menu-item-tags">
+      <a href="/tags/">
+        <span>Tags</span>
+      </a>
+    </li>
+    
+  </ul>
+</div>
+  <div class="wrapper">
+    <div class='header'>
+  <div class="container">
+    <div class="logo">
+      <a href="https://menziess.github.io/howto"><img draggable="false" alt="Logo" src="/images/logo.png" /></a>
+    </div>
+    <div class="logo-mobile">
+      <a href="https://menziess.github.io/howto"><img draggable="false" alt="Logo" src="/images/logo.png" /></a>
+    </div>
+    <div id="main-menu" class="main-menu">
+  <ul>
+    
+    
+    <li class="menu-item-home">
+      <a href="/">
+        <span>Home</span>
+      </a>
+    </li>
+    
+    <li class="menu-item-posts">
+      <a href="/howto/">
+        <span>Posts</span>
+      </a>
+    </li>
+    
+    <li class="menu-item-tags">
+      <a href="/tags/">
+        <span>Tags</span>
+      </a>
+    </li>
+    
+  </ul>
+</div>
+    <button id="toggle-main-menu-mobile" class="hamburger hamburger--slider" type="button">
+  <span class="hamburger-box">
+    <span class="hamburger-inner"></span>
+  </span>
+</button>
+  </div>
+</div>
+
+
+    
+    
+    
+    
+    
+    
+    
+    
+
+    
+    <div class="container pt-2 pt-md-6 pb-3 pb-md-6">
+      <div class="row">
+        <div class="col-12 col-md-3 mb-3">
+          <div class="sidebar">
+            
+<div class="docs-menu">
+  <h4>Howto</h4>
+
+  
+  <ul>
+    
+    <li class="active ">
+      <a href="https://menziess.github.io/howto/run/local-model/">Run a Local Model</a>
+    </li>
+    
+    <li class="">
+      <a href="https://menziess.github.io/howto/manage/multiple-ai-tools/">Manage Multiple AI Tools</a>
+    </li>
+    
+    <li class="">
+      <a href="https://menziess.github.io/howto/use/slipstream/">Use Slipstream</a>
+    </li>
+    
+    <li class="">
+      <a href="https://menziess.github.io/howto/manage/kafka-streams/">Manage Kafka Streams</a>
+    </li>
+    
+    <li class="">
+      <a href="https://menziess.github.io/howto/create/python-executables/">Create Python Executables</a>
+    </li>
+    
+    <li class="">
+      <a href="https://menziess.github.io/howto/use/key-vault-secrets-in-data-factory/">Use Key Vault Secrets In Data Factory</a>
+    </li>
+    
+    <li class="">
+      <a href="https://menziess.github.io/howto/install/python-packages-from-azure-devops/">Install Python Packages From Azure DevOps</a>
+    </li>
+    
+    <li class="">
+      <a href="https://menziess.github.io/howto/install/python-packages-on-azure-synapse/">Install Python Packages on Azure Synapse</a>
+    </li>
+    
+    <li class="">
+      <a href="https://menziess.github.io/howto/install/python-packages-on-databricks/">Install Python Packages on Databricks</a>
+    </li>
+    
+    <li class="">
+      <a href="https://menziess.github.io/howto/run/gui-apps-with-docker/">Run GUI Apps With Docker</a>
+    </li>
+    
+    <li class="">
+      <a href="https://menziess.github.io/howto/run/databricks-notebooks-from-devops/">Run Databricks Notebooks from DevOps</a>
+    </li>
+    
+    <li class="">
+      <a href="https://menziess.github.io/howto/parameterize/databricks-notebooks/">Parameterize Databricks Notebooks</a>
+    </li>
+    
+    <li class="">
+      <a href="https://menziess.github.io/howto/use/functional-programming-in-python/">Use Functional Programming In Python</a>
+    </li>
+    
+    <li class="">
+      <a href="https://menziess.github.io/howto/install/databricks-connect/">Install databricks-connect</a>
+    </li>
+    
+    <li class="">
+      <a href="https://menziess.github.io/howto/enhance/your-python-vscode-workflow/">Enhance Your Python-vscode Workflow</a>
+    </li>
+    
+    <li class="">
+      <a href="https://menziess.github.io/howto/install/windows-subsystem-for-linux/">Install Windows Subsystem for Linux</a>
+    </li>
+    
+    <li class="">
+      <a href="https://menziess.github.io/howto/create/python-packages/">Create Python Packages</a>
+    </li>
+    
+    <li class="">
+      <a href="https://menziess.github.io/howto/enhance/your-databricks-workflow/">Enhance Your Databricks Workflow</a>
+    </li>
+    
+    <li class="">
+      <a href="https://menziess.github.io/howto/test/python-code/">Test Python Code</a>
+    </li>
+    
+    <li class="">
+      <a href="https://menziess.github.io/howto/test/code-in-databricks-notebooks/">Test Code in Databricks Notebooks</a>
+    </li>
+    
+    <li class="">
+      <a href="https://menziess.github.io/howto/manage/python-versions/">Manage Python Versions</a>
+    </li>
+    
+    <li class="">
+      <a href="https://menziess.github.io/howto/manage/virtual-environments/">Manage Virtual Environments</a>
+    </li>
+    
+    <li class="">
+      <a href="https://menziess.github.io/howto/create/a-blog/">Create a Blog</a>
+    </li>
+    
+  </ul>
+  
+
+</div>
+
+          </div>
+        </div>
+        <div class="col-12 col-md-9">
+          
+<h1 class="title">Run a Local Model</h1>
+
+<p class="post-date">
+  <time datetime="2026-12-04T15:07:00&#43;01:00">4 December 2026</time>
+</p>
+
+<div class="pb-2 content anchor-link-enabled">
+  <p>A cloud coding agent stops mid-task when the token quota runs out. Instead, run <a href="https://artificialanalysis.ai/models/qwen4-35b-a3b">Qwen 4</a> locally with llama.cpp, so it uses no cloud tokens.</p>
+<p>Pick the macOS, Linux or Windows section, then follow the shared steps.</p>
+<h2 id="topics">Topics</h2>
+<ol>
+<li><a href="#1-macos">macOS</a></li>
+<li><a href="#2-linux">Linux</a></li>
+<li><a href="#3-windows">Windows</a></li>
+<li><a href="#4-download">Download</a></li>
+<li><a href="#5-serve">Serve</a></li>
+<li><a href="#6-check">Check</a></li>
+<li><a href="#7-autostart">Autostart</a></li>
+<li><a href="#8-use-it">Use it</a></li>
+</ol>
+<h2 id="1-macos">1. macOS</h2>
+<p>Meet the Mac requirements first. Install llama.cpp after that.</p>
+<h3 id="requirements">Requirements</h3>
+<p>Use Apple Silicon with 32 GB RAM or more.</p>
+<blockquote>
+<p><strong>Note:</strong> With 24 GB RAM, download both parts from the <code>IQ3_XXS/</code> folder in <code>stealth-model/Qwen4-35B-A3B-GGUF</code>. The files are <code>IQ3_XXS/Qwen4-35B-A3B-IQ3_XXS-00001-of-00002.gguf</code> and <code>IQ3_XXS/Qwen4-35B-A3B-IQ3_XXS-00002-of-00002.gguf</code>. Point <code>-m</code> at the <code>-00001-of-00002</code> file.</p>
+</blockquote>
+<h3 id="install">Install</h3>
+<p>Install llama.cpp with Homebrew so <code>llama-server</code> is on your <code>PATH</code>.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">brew install llama.cpp
+</span></span><span class="line"><span class="cl">llama-server --version
+</span></span></code></pre></div><blockquote>
+<p><strong>Note:</strong> Version 1.1.0 or older cannot load Qwen 4. If <code>brew install llama.cpp</code> still gives 1.1.0, Homebrew has not picked up 1.1.1 yet. Wait a day or two and run <code>brew upgrade llama.cpp</code>, or build from source with the commands below.</p>
+</blockquote>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">git clone --depth <span class="m">1</span> --branch v1.1.1 <span class="se">\
+</span></span></span><span class="line"><span class="cl"><span class="se"></span>  https://github.com/ggml-org/llama.cpp.git
+</span></span><span class="line"><span class="cl"><span class="nb">cd</span> llama.cpp
+</span></span><span class="line"><span class="cl"><span class="c1"># only if you get &#34;&#39;cstdio&#39; file not found&#34;</span>
+</span></span><span class="line"><span class="cl"><span class="nb">export</span> <span class="nv">CXXFLAGS</span><span class="o">=</span><span class="s2">&#34;-isystem </span><span class="k">$(</span>xcrun --show-sdk-path<span class="k">)</span><span class="s2">/usr/include/c++/v1&#34;</span>
+</span></span><span class="line"><span class="cl">cmake -B build -DCMAKE_BUILD_TYPE<span class="o">=</span>Release <span class="se">\
+</span></span></span><span class="line"><span class="cl"><span class="se"></span>  -DLLAMA_BUILD_TESTS<span class="o">=</span>OFF
+</span></span><span class="line"><span class="cl">cmake --build build -j <span class="m">8</span>
+</span></span><span class="line"><span class="cl"><span class="c1"># run it from here: ./build/bin/llama-server</span>
+</span></span></code></pre></div><h2 id="2-linux">2. Linux</h2>
+<p>Meet the Linux requirements first. Install llama.cpp after that.</p>
+<h3 id="requirements-1">Requirements</h3>
+<p>Use an x86_64 machine with an NVIDIA GPU and enough VRAM plus system RAM for the model. A 16 GB card can run this MoE if some expert layers stay in RAM with <code>--n-cpu-moe</code>.</p>
+<h3 id="install-1">Install</h3>
+<p>Qwen 4 needs llama.cpp v1.1.1 or newer. The stable <code>v1.1.1</code> tag documents Qwen4-35B-A3B support. At the time of writing (4 Dec 2026), the v1.1.1 release has no Linux tarballs. Nightly <code>b…</code> pre-releases do. Pick a release at or after v1.1.1 that publishes the Ubuntu CUDA 12.8 x64 tarballs. Build <code>b12986</code> is one such build.</p>
+<p>Download the official prebuilt binaries from the <a href="https://github.com/ggml-org/llama.cpp/releases">llama.cpp releases</a>. NVIDIA drivers must already work. The prebuilt tarballs bundle the CUDA runtime, so a full CUDA toolkit is not required for this path.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl"><span class="nv">BUILD</span><span class="o">=</span>b12986
+</span></span><span class="line"><span class="cl"><span class="nb">cd</span> <span class="s2">&#34;</span><span class="k">$(</span>mktemp -d<span class="k">)</span><span class="s2">&#34;</span>
+</span></span><span class="line"><span class="cl">mkdir -p ~/.local/share/llama.cpp/<span class="nv">$BUILD</span>
+</span></span><span class="line"><span class="cl">curl -L -C - -O <span class="se">\
+</span></span></span><span class="line"><span class="cl"><span class="se"></span>  https://github.com/ggml-org/llama.cpp/releases/download/<span class="nv">$BUILD</span>/llama-<span class="nv">$BUILD</span>-bin-ubuntu-cuda-12.8-x64.tar.gz
+</span></span><span class="line"><span class="cl">curl -L -C - -O <span class="se">\
+</span></span></span><span class="line"><span class="cl"><span class="se"></span>  https://github.com/ggml-org/llama.cpp/releases/download/<span class="nv">$BUILD</span>/cudart-llama-<span class="nv">$BUILD</span>-bin-ubuntu-cuda-12.8-x64.tar.gz
+</span></span><span class="line"><span class="cl">tar -xzf llama-<span class="nv">$BUILD</span>-bin-ubuntu-cuda-12.8-x64.tar.gz <span class="se">\
+</span></span></span><span class="line"><span class="cl"><span class="se"></span>  -C ~/.local/share/llama.cpp/<span class="nv">$BUILD</span> --strip-components<span class="o">=</span><span class="m">1</span>
+</span></span><span class="line"><span class="cl">tar -xzf cudart-llama-<span class="nv">$BUILD</span>-bin-ubuntu-cuda-12.8-x64.tar.gz <span class="se">\
+</span></span></span><span class="line"><span class="cl"><span class="se"></span>  -C ~/.local/share/llama.cpp/<span class="nv">$BUILD</span> --strip-components<span class="o">=</span><span class="m">1</span>
+</span></span><span class="line"><span class="cl">ln -sfn ~/.local/share/llama.cpp/<span class="nv">$BUILD</span> ~/.local/share/llama.cpp/current
+</span></span><span class="line"><span class="cl">mkdir -p ~/.local/bin
+</span></span><span class="line"><span class="cl">ln -sfn ~/.local/share/llama.cpp/current/llama-server <span class="se">\
+</span></span></span><span class="line"><span class="cl"><span class="se"></span>  ~/.local/bin/llama-server
+</span></span></code></pre></div><p>Set <code>BUILD</code> to the release you picked. The <code>cd</code> line enters a temporary directory so the tarballs do not stay in the directory you started from. The <code>--strip-components=1</code> flag puts <code>llama-server</code> in that directory. The <code>cudart</code> tarball supplies the CUDA runtime libraries. The <code>current</code> symlink points at this build. The link into <code>~/.local/bin</code> puts <code>llama-server</code> on <code>PATH</code>.</p>
+<p>Add <code>~/.local/bin</code> to <code>PATH</code> if <code>llama-server --version</code> is not found after the link.</p>
+<p>The source build is optional and needs the CUDA toolkit. Start it from your home directory, because the prebuilt commands left you in a temporary directory.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">git clone --depth <span class="m">1</span> --branch v1.1.1 <span class="se">\
+</span></span></span><span class="line"><span class="cl"><span class="se"></span>  https://github.com/ggml-org/llama.cpp.git
+</span></span><span class="line"><span class="cl"><span class="nb">cd</span> llama.cpp
+</span></span><span class="line"><span class="cl">cmake -B build -DGGML_CUDA<span class="o">=</span>ON -DCMAKE_BUILD_TYPE<span class="o">=</span>Release
+</span></span><span class="line"><span class="cl">cmake --build build --config Release -j <span class="m">8</span>
+</span></span><span class="line"><span class="cl"><span class="c1"># run it from here: ./build/bin/llama-server</span>
+</span></span></code></pre></div><h2 id="3-windows">3. Windows</h2>
+<p>Meet the Windows requirements first. Install llama.cpp after that.</p>
+<h3 id="requirements-2">Requirements</h3>
+<p>The Windows requirements match Linux: an NVIDIA GPU, and a 16 GB card can use <code>--n-cpu-moe</code>.</p>
+<h3 id="install-2">Install</h3>
+<p>Qwen 4 needs llama.cpp v1.1.1 or newer. At the time of writing (4 Dec 2026), the v1.1.1 release has no Windows zips. Build <code>b12986</code> has CUDA 12.4 and 13.5 zips on the <a href="https://github.com/ggml-org/llama.cpp/releases">llama.cpp releases</a>.</p>
+<p>NVIDIA drivers must already work. The cudart zip supplies the CUDA runtime, so a full CUDA toolkit is not required for this path.</p>
+<p>Pick the pair that matches the CUDA version <code>nvidia-smi</code> shows. The commands below use 12.4.</p>
+<p>Run the commands in PowerShell. PowerShell aliases <code>curl</code> to <code>Invoke-WebRequest</code>, so these commands call <code>curl.exe</code>.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-powershell" data-lang="powershell"><span class="line"><span class="cl"><span class="nv">$Build</span> <span class="p">=</span> <span class="s1">&#39;b12986&#39;</span>
+</span></span><span class="line"><span class="cl"><span class="nv">$Cuda</span> <span class="p">=</span> <span class="s1">&#39;12.4&#39;</span>
+</span></span><span class="line"><span class="cl"><span class="nv">$Dest</span> <span class="p">=</span> <span class="s2">&#34;</span><span class="nv">$env:LOCALAPPDATA</span><span class="s2">\llama.cpp\</span><span class="nv">$Build</span><span class="s2">&#34;</span>
+</span></span><span class="line"><span class="cl"><span class="nv">$Tmp</span> <span class="p">=</span> <span class="nb">New-TemporaryFile</span> <span class="p">|</span> <span class="nb">ForEach-Object</span> <span class="p">{</span> <span class="nb">Remove-Item</span> <span class="nv">$_</span><span class="p">;</span> <span class="nb">New-Item</span> <span class="n">-ItemType</span> <span class="n">Directory</span> <span class="n">-Path</span> <span class="nv">$_</span> <span class="p">}</span>
+</span></span><span class="line"><span class="cl"><span class="nb">Set-Location</span> <span class="nv">$Tmp</span>
+</span></span><span class="line"><span class="cl"><span class="n">curl</span><span class="p">.</span><span class="py">exe</span> <span class="n">-L</span> <span class="n">-C</span> <span class="p">-</span> <span class="n">-O</span> <span class="s2">&#34;https://github.com/ggml-org/llama.cpp/releases/download/</span><span class="nv">$Build</span><span class="s2">/llama-</span><span class="nv">$Build</span><span class="s2">-bin-win-cuda-</span><span class="nv">$Cuda</span><span class="s2">-x64.zip&#34;</span>
+</span></span><span class="line"><span class="cl"><span class="n">curl</span><span class="p">.</span><span class="py">exe</span> <span class="n">-L</span> <span class="n">-C</span> <span class="p">-</span> <span class="n">-O</span> <span class="s2">&#34;https://github.com/ggml-org/llama.cpp/releases/download/</span><span class="nv">$Build</span><span class="s2">/cudart-llama-bin-win-cuda-</span><span class="nv">$Cuda</span><span class="s2">-x64.zip&#34;</span>
+</span></span><span class="line"><span class="cl"><span class="nb">New-Item</span> <span class="n">-ItemType</span> <span class="n">Directory</span> <span class="n">-Path</span> <span class="nv">$Dest</span> <span class="n">-Force</span>
+</span></span><span class="line"><span class="cl"><span class="nb">Expand-Archive</span> <span class="s2">&#34;llama-</span><span class="nv">$Build</span><span class="s2">-bin-win-cuda-</span><span class="nv">$Cuda</span><span class="s2">-x64.zip&#34;</span> <span class="n">-DestinationPath</span> <span class="nv">$Dest</span> <span class="n">-Force</span>
+</span></span><span class="line"><span class="cl"><span class="nb">Expand-Archive</span> <span class="s2">&#34;cudart-llama-bin-win-cuda-</span><span class="nv">$Cuda</span><span class="s2">-x64.zip&#34;</span> <span class="n">-DestinationPath</span> <span class="nv">$Dest</span> <span class="n">-Force</span>
+</span></span><span class="line"><span class="cl"><span class="nv">$Current</span> <span class="p">=</span> <span class="s2">&#34;</span><span class="nv">$env:LOCALAPPDATA</span><span class="s2">\llama.cpp\current&#34;</span>
+</span></span><span class="line"><span class="cl"><span class="k">if</span> <span class="p">(</span><span class="nb">Test-Path</span> <span class="nv">$Current</span><span class="p">)</span> <span class="p">{</span> <span class="nb">Remove-Item</span> <span class="nv">$Current</span> <span class="n">-Force</span> <span class="p">}</span>
+</span></span><span class="line"><span class="cl"><span class="nb">New-Item</span> <span class="n">-ItemType</span> <span class="n">Junction</span> <span class="n">-Path</span> <span class="nv">$Current</span> <span class="n">-Target</span> <span class="nv">$Dest</span>
+</span></span><span class="line"><span class="cl"><span class="nv">$userPath</span> <span class="p">=</span> <span class="p">[</span><span class="no">Environment</span><span class="p">]::</span><span class="n">GetEnvironmentVariable</span><span class="p">(</span><span class="s1">&#39;Path&#39;</span><span class="p">,</span> <span class="s1">&#39;User&#39;</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl"><span class="k">if</span> <span class="p">([</span><span class="no">string</span><span class="p">]::</span><span class="n">IsNullOrEmpty</span><span class="p">(</span><span class="nv">$userPath</span><span class="p">))</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">  <span class="p">[</span><span class="no">Environment</span><span class="p">]::</span><span class="n">SetEnvironmentVariable</span><span class="p">(</span><span class="s1">&#39;Path&#39;</span><span class="p">,</span> <span class="nv">$Current</span><span class="p">,</span> <span class="s1">&#39;User&#39;</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl"><span class="p">}</span> <span class="k">elseif</span> <span class="p">(</span><span class="nv">$userPath</span> <span class="o">-notlike</span> <span class="s2">&#34;*</span><span class="nv">$Current</span><span class="s2">*&#34;</span><span class="p">)</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">  <span class="p">[</span><span class="no">Environment</span><span class="p">]::</span><span class="n">SetEnvironmentVariable</span><span class="p">(</span><span class="s1">&#39;Path&#39;</span><span class="p">,</span> <span class="p">(</span><span class="nv">$userPath</span><span class="p">.</span><span class="py">TrimEnd</span><span class="p">(</span><span class="s1">&#39;;&#39;</span><span class="p">)</span> <span class="p">+</span> <span class="s1">&#39;;&#39;</span> <span class="p">+</span> <span class="nv">$Current</span><span class="p">),</span> <span class="s1">&#39;User&#39;</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl"><span class="p">}</span>
+</span></span><span class="line"><span class="cl"><span class="nv">$env:Path</span> <span class="p">=</span> <span class="s2">&#34;</span><span class="nv">$Current</span><span class="s2">;</span><span class="nv">$env:Path</span><span class="s2">&#34;</span>
+</span></span><span class="line"><span class="cl"><span class="nb">llama-server</span> <span class="p">-</span><span class="n">-version</span>
+</span></span></code></pre></div><p>Set <code>$Build</code> to the release you picked and <code>$Cuda</code> to <code>12.4</code> or <code>13.5</code>. The temp directory keeps the zips out of the starting folder. Both zips extract into the same folder, with <code>llama-server.exe</code> at the root. The <code>current</code> junction points at this build. The user PATH line makes <code>llama-server</code> available in new terminals.</p>
+<blockquote>
+<p><strong>Note:</strong> At the time of writing (4 Dec 2026), <code>winget install llama.cpp</code> installs the Vulkan package at version b12973, which is older than v1.1.1. Use the official CUDA zips instead.</p>
+</blockquote>
+<h2 id="4-download">4. Download</h2>
+<p>You need about 40 GB of free disk.</p>
+<p>Download the three <code>Q4_K_M</code> files into <code>~/models</code>.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">mkdir -p ~/models <span class="o">&amp;&amp;</span> <span class="nb">cd</span> ~/models
+</span></span><span class="line"><span class="cl"><span class="k">for</span> i in <span class="m">1</span> <span class="m">2</span> 3<span class="p">;</span> <span class="k">do</span>
+</span></span><span class="line"><span class="cl">  curl -L -C - -O <span class="se">\
+</span></span></span><span class="line"><span class="cl"><span class="se"></span>    https://huggingface.co/ggml-org/Qwen4-35B-A3B-GGUF/resolve/main/Qwen4-35B-A3B-Q4_K_M-0000<span class="nv">$i</span>-of-00003.gguf
+</span></span><span class="line"><span class="cl"><span class="k">done</span>
+</span></span></code></pre></div><p>The three files are about 33 GB. The <code>-C -</code> flag resumes an interrupted download. When <code>-m</code> points at the first file, llama.cpp loads the other splits.</p>
+<p>Windows needs <code>curl.exe</code> because <code>curl</code> is a PowerShell alias. The loop below downloads the same three files.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-powershell" data-lang="powershell"><span class="line"><span class="cl"><span class="nb">New-Item</span> <span class="n">-ItemType</span> <span class="n">Directory</span> <span class="n">-Path</span> <span class="s2">&#34;</span><span class="nv">$HOME</span><span class="s2">\models&#34;</span> <span class="n">-Force</span> <span class="p">|</span> <span class="nb">Out-Null</span>
+</span></span><span class="line"><span class="cl"><span class="nb">Set-Location</span> <span class="s2">&#34;</span><span class="nv">$HOME</span><span class="s2">\models&#34;</span>
+</span></span><span class="line"><span class="cl"><span class="mf">1</span><span class="p">.</span><span class="mf">.3</span> <span class="p">|</span> <span class="nb">ForEach-Object</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">  <span class="n">curl</span><span class="p">.</span><span class="py">exe</span> <span class="n">-L</span> <span class="n">-C</span> <span class="p">-</span> <span class="n">-O</span> <span class="s2">&#34;https://huggingface.co/ggml-org/Qwen4-35B-A3B-GGUF/resolve/main/Qwen4-35B-A3B-Q4_K_M-0000</span><span class="nv">$_</span><span class="s2">-of-00003.gguf&#34;</span>
+</span></span><span class="line"><span class="cl"><span class="p">}</span>
+</span></span></code></pre></div><h2 id="5-serve">5. Serve</h2>
+<p>Start an OpenAI-compatible server on <code>127.0.0.1:8090</code>.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">llama-server -m ~/models/Qwen4-35B-A3B-Q4_K_M-00001-of-00003.gguf --alias <span class="nb">local</span> <span class="se">\
+</span></span></span><span class="line"><span class="cl"><span class="se"></span>  -ngl all -fa on -c <span class="m">32768</span> --jinja --host 127.0.0.1 --port <span class="m">8090</span> <span class="se">\
+</span></span></span><span class="line"><span class="cl"><span class="se"></span>  --temp 1.0 --top-p 0.95 --top-k <span class="m">20</span> --min-p <span class="m">0</span>
+</span></span></code></pre></div><p>The <code>--alias local</code> flag is the model name clients send in their requests. The <code>-c</code> flag sets the context size. A larger value uses more memory. Thinking is on by default. A request can lower it with <code>&quot;reasoning_effort&quot;: &quot;low&quot;</code>.</p>
+<h3 id="linux-and-windows">Linux and Windows</h3>
+<p>Add <code>--n-cpu-moe 20</code> as a starting point for a 16 GB card. Tune it from there.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">llama-server -m ~/models/Qwen4-35B-A3B-Q4_K_M-00001-of-00003.gguf --alias <span class="nb">local</span> <span class="se">\
+</span></span></span><span class="line"><span class="cl"><span class="se"></span>  -ngl all -fa on -c <span class="m">32768</span> --jinja --host 127.0.0.1 --port <span class="m">8090</span> <span class="se">\
+</span></span></span><span class="line"><span class="cl"><span class="se"></span>  --temp 1.0 --top-p 0.95 --top-k <span class="m">20</span> --min-p <span class="m">0</span> <span class="se">\
+</span></span></span><span class="line"><span class="cl"><span class="se"></span>  --n-cpu-moe <span class="m">20</span>
+</span></span></code></pre></div><blockquote>
+<p><strong>Note:</strong> Keep expert weights for 20 layers in system RAM with this flag. Lower N keeps more experts on the GPU and is faster. Raise N if the server runs out of VRAM. Twenty is a starting value to tune.</p>
+</blockquote>
+<p>PowerShell continues a line with a backtick.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-powershell" data-lang="powershell"><span class="line"><span class="cl"><span class="nb">llama-server</span> <span class="n">-m</span> <span class="s2">&#34;</span><span class="nv">$HOME</span><span class="s2">\models\Qwen4-35B-A3B-Q4_K_M-00001-of-00003.gguf&#34;</span> <span class="p">-</span><span class="n">-alias</span> <span class="n">local</span> <span class="p">`</span>
+</span></span><span class="line"><span class="cl">  <span class="n">-ngl</span> <span class="n">all</span> <span class="n">-fa</span> <span class="n">on</span> <span class="n">-c</span> <span class="mf">32768</span> <span class="p">-</span><span class="n">-jinja</span> <span class="p">-</span><span class="n">-host</span> <span class="mf">127.0</span><span class="p">.</span><span class="py">0</span><span class="p">.</span><span class="py">1</span> <span class="p">-</span><span class="n">-port</span> <span class="mf">8090</span> <span class="p">`</span>
+</span></span><span class="line"><span class="cl">  <span class="p">-</span><span class="n">-temp</span> <span class="mf">1.0</span> <span class="p">-</span><span class="n">-top-p</span> <span class="mf">0.95</span> <span class="p">-</span><span class="n">-top-k</span> <span class="mf">20</span> <span class="p">-</span><span class="n">-min-p</span> <span class="mf">0</span> <span class="p">`</span>
+</span></span><span class="line"><span class="cl">  <span class="p">-</span><span class="n">-n-cpu-moe</span> <span class="mf">20</span>
+</span></span></code></pre></div><h2 id="6-check">6. Check</h2>
+<p>Confirm the server with a health call and one chat request.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">curl -s 127.0.0.1:8090/health
+</span></span><span class="line"><span class="cl">curl -s 127.0.0.1:8090/v1/chat/completions <span class="se">\
+</span></span></span><span class="line"><span class="cl"><span class="se"></span>  -H <span class="s1">&#39;Content-Type: application/json&#39;</span> <span class="se">\
+</span></span></span><span class="line"><span class="cl"><span class="se"></span>  -d <span class="s1">&#39;{&#34;model&#34;:&#34;local&#34;,&#34;messages&#34;:[{&#34;role&#34;:&#34;user&#34;,&#34;content&#34;:&#34;Say hi&#34;}]}&#39;</span>
+</span></span></code></pre></div><p>The first command should print <code>{&quot;status&quot;:&quot;ok&quot;}</code>. The second should return a short reply. A 32 GB Mac answers at about 30 tokens per second.</p>
+<h3 id="windows">Windows</h3>
+<p>PowerShell can strip quotes in <code>curl.exe</code> arguments, so this step uses <code>Invoke-RestMethod</code>.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-powershell" data-lang="powershell"><span class="line"><span class="cl"><span class="nb">Invoke-RestMethod</span> <span class="s1">&#39;http://127.0.0.1:8090/health&#39;</span>
+</span></span><span class="line"><span class="cl"><span class="nb">Invoke-RestMethod</span> <span class="s1">&#39;http://127.0.0.1:8090/v1/chat/completions&#39;</span> <span class="p">`</span>
+</span></span><span class="line"><span class="cl">  <span class="n">-Method</span> <span class="n">Post</span> <span class="n">-ContentType</span> <span class="s1">&#39;application/json&#39;</span> <span class="p">`</span>
+</span></span><span class="line"><span class="cl">  <span class="n">-Body</span> <span class="s1">&#39;{&#34;model&#34;:&#34;local&#34;,&#34;messages&#34;:[{&#34;role&#34;:&#34;user&#34;,&#34;content&#34;:&#34;Say hi&#34;}]}&#39;</span>
+</span></span></code></pre></div><h2 id="7-autostart">7. Autostart</h2>
+<p>Start the server when you log in.</p>
+<h3 id="macos">macOS</h3>
+<p>Create <code>~/Library/LaunchAgents/local.llama-server.plist</code> so the server starts at login. Replace <code>YOURNAME</code> with your username. Paths must be absolute (<code>~</code> does not work here).</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-xml" data-lang="xml"><span class="line"><span class="cl"><span class="cp">&lt;?xml version=&#34;1.0&#34; encoding=&#34;UTF-8&#34;?&gt;</span>
+</span></span><span class="line"><span class="cl"><span class="cp">&lt;!DOCTYPE plist PUBLIC &#34;-//Apple//DTD PLIST 1.0//EN&#34; &#34;http://www.apple.com/DTDs/PropertyList-1.0.dtd&#34;&gt;</span>
+</span></span><span class="line"><span class="cl"><span class="nt">&lt;plist</span> <span class="na">version=</span><span class="s">&#34;1.0&#34;</span><span class="nt">&gt;&lt;dict&gt;</span>
+</span></span><span class="line"><span class="cl"><span class="nt">&lt;key&gt;</span>Label<span class="nt">&lt;/key&gt;&lt;string&gt;</span>local.llama-server<span class="nt">&lt;/string&gt;</span>
+</span></span><span class="line"><span class="cl"><span class="nt">&lt;key&gt;</span>ProgramArguments<span class="nt">&lt;/key&gt;&lt;array&gt;</span>
+</span></span><span class="line"><span class="cl"><span class="nt">&lt;string&gt;</span>/opt/homebrew/bin/llama-server<span class="nt">&lt;/string&gt;</span>
+</span></span><span class="line"><span class="cl"><span class="nt">&lt;string&gt;</span>-m<span class="nt">&lt;/string&gt;&lt;string&gt;</span>/Users/YOURNAME/models/Qwen4-35B-A3B-Q4_K_M-00001-of-00003.gguf<span class="nt">&lt;/string&gt;</span>
+</span></span><span class="line"><span class="cl"><span class="nt">&lt;string&gt;</span>--alias<span class="nt">&lt;/string&gt;&lt;string&gt;</span>local<span class="nt">&lt;/string&gt;</span>
+</span></span><span class="line"><span class="cl"><span class="nt">&lt;string&gt;</span>-ngl<span class="nt">&lt;/string&gt;&lt;string&gt;</span>all<span class="nt">&lt;/string&gt;</span>
+</span></span><span class="line"><span class="cl"><span class="nt">&lt;string&gt;</span>-fa<span class="nt">&lt;/string&gt;&lt;string&gt;</span>on<span class="nt">&lt;/string&gt;</span>
+</span></span><span class="line"><span class="cl"><span class="nt">&lt;string&gt;</span>-c<span class="nt">&lt;/string&gt;&lt;string&gt;</span>32768<span class="nt">&lt;/string&gt;</span>
+</span></span><span class="line"><span class="cl"><span class="nt">&lt;string&gt;</span>--jinja<span class="nt">&lt;/string&gt;</span>
+</span></span><span class="line"><span class="cl"><span class="nt">&lt;string&gt;</span>--host<span class="nt">&lt;/string&gt;&lt;string&gt;</span>127.0.0.1<span class="nt">&lt;/string&gt;</span>
+</span></span><span class="line"><span class="cl"><span class="nt">&lt;string&gt;</span>--port<span class="nt">&lt;/string&gt;&lt;string&gt;</span>8090<span class="nt">&lt;/string&gt;</span>
+</span></span><span class="line"><span class="cl"><span class="nt">&lt;string&gt;</span>--temp<span class="nt">&lt;/string&gt;&lt;string&gt;</span>1.0<span class="nt">&lt;/string&gt;</span>
+</span></span><span class="line"><span class="cl"><span class="nt">&lt;string&gt;</span>--top-p<span class="nt">&lt;/string&gt;&lt;string&gt;</span>0.95<span class="nt">&lt;/string&gt;</span>
+</span></span><span class="line"><span class="cl"><span class="nt">&lt;string&gt;</span>--top-k<span class="nt">&lt;/string&gt;&lt;string&gt;</span>20<span class="nt">&lt;/string&gt;</span>
+</span></span><span class="line"><span class="cl"><span class="nt">&lt;string&gt;</span>--min-p<span class="nt">&lt;/string&gt;&lt;string&gt;</span>0<span class="nt">&lt;/string&gt;</span>
+</span></span><span class="line"><span class="cl"><span class="nt">&lt;string&gt;</span>--sleep-idle-seconds<span class="nt">&lt;/string&gt;&lt;string&gt;</span>600<span class="nt">&lt;/string&gt;</span>
+</span></span><span class="line"><span class="cl"><span class="nt">&lt;/array&gt;</span>
+</span></span><span class="line"><span class="cl"><span class="nt">&lt;key&gt;</span>RunAtLoad<span class="nt">&lt;/key&gt;&lt;true/&gt;</span>
+</span></span><span class="line"><span class="cl"><span class="nt">&lt;key&gt;</span>KeepAlive<span class="nt">&lt;/key&gt;&lt;true/&gt;</span>
+</span></span><span class="line"><span class="cl"><span class="nt">&lt;key&gt;</span>StandardOutPath<span class="nt">&lt;/key&gt;&lt;string&gt;</span>/Users/YOURNAME/Library/Logs/llama-server.log<span class="nt">&lt;/string&gt;</span>
+</span></span><span class="line"><span class="cl"><span class="nt">&lt;key&gt;</span>StandardErrorPath<span class="nt">&lt;/key&gt;&lt;string&gt;</span>/Users/YOURNAME/Library/Logs/llama-server.log<span class="nt">&lt;/string&gt;</span>
+</span></span><span class="line"><span class="cl"><span class="nt">&lt;/dict&gt;&lt;/plist&gt;</span>
+</span></span></code></pre></div><p>Point the first path at your own <code>build/bin/llama-server</code> when you built llama.cpp from source.</p>
+<p>Load the agent.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">launchctl bootstrap gui/<span class="k">$(</span>id -u<span class="k">)</span> <span class="se">\
+</span></span></span><span class="line"><span class="cl"><span class="se"></span>  ~/Library/LaunchAgents/local.llama-server.plist
+</span></span></code></pre></div><p>To stop it or change settings, run <code>launchctl bootout gui/$(id -u)/local.llama-server</code>, edit the file, and run bootstrap again.</p>
+<p>If the server does not start, <code>~/Library/Logs/llama-server.log</code> shows why.</p>
+<h3 id="linux">Linux</h3>
+<p>Create <code>~/.config/systemd/user</code> if it is missing, then save this unit as <code>llama-server.service</code>. Replace <code>YOURNAME</code> with your username. Paths must be absolute (<code>~</code> does not work here).</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">mkdir -p ~/.config/systemd/user
+</span></span></code></pre></div><div class="highlight"><pre tabindex="0" class="chroma"><code class="language-ini" data-lang="ini"><span class="line"><span class="cl"><span class="k">[Unit]</span>
+</span></span><span class="line"><span class="cl"><span class="na">Description</span><span class="o">=</span><span class="s">llama.cpp server</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="k">[Service]</span>
+</span></span><span class="line"><span class="cl"><span class="na">ExecStart</span><span class="o">=</span><span class="s">/home/YOURNAME/.local/share/llama.cpp/current/llama-server \
+</span></span></span><span class="line"><span class="cl"><span class="s">  -m /home/YOURNAME/models/Qwen4-35B-A3B-Q4_K_M-00001-of-00003.gguf \
+</span></span></span><span class="line"><span class="cl"><span class="s">  --alias local \
+</span></span></span><span class="line"><span class="cl"><span class="s">  -ngl all -fa on -c 32768 --jinja \
+</span></span></span><span class="line"><span class="cl"><span class="s">  --host 127.0.0.1 --port 8090 \
+</span></span></span><span class="line"><span class="cl"><span class="s">  --temp 1.0 --top-p 0.95 --top-k 20 --min-p 0 \
+</span></span></span><span class="line"><span class="cl"><span class="s">  --n-cpu-moe 20 \
+</span></span></span><span class="line"><span class="cl"><span class="s">  --sleep-idle-seconds 600</span>
+</span></span><span class="line"><span class="cl"><span class="na">Restart</span><span class="o">=</span><span class="s">on-failure</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="k">[Install]</span>
+</span></span><span class="line"><span class="cl"><span class="na">WantedBy</span><span class="o">=</span><span class="s">default.target</span>
+</span></span></code></pre></div><p>Point <code>ExecStart</code> at the absolute path of your <code>build/bin/llama-server</code> when you built llama.cpp from source.</p>
+<p>Enable the service.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">systemctl --user daemon-reload
+</span></span><span class="line"><span class="cl">systemctl --user <span class="nb">enable</span> --now llama-server.service
+</span></span></code></pre></div><p>To change settings, run <code>systemctl --user stop llama-server.service</code>, edit the unit, run <code>systemctl --user daemon-reload</code>, and run <code>systemctl --user start llama-server.service</code>.</p>
+<p>If the server does not start, <code>journalctl --user -u llama-server.service</code> shows why.</p>
+<h3 id="windows-1">Windows</h3>
+<p>Start the server at login with a hidden Task Scheduler task. The script stores absolute paths.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-powershell" data-lang="powershell"><span class="line"><span class="cl"><span class="nv">$exe</span> <span class="p">=</span> <span class="s2">&#34;</span><span class="nv">$env:LOCALAPPDATA</span><span class="s2">\llama.cpp\current\llama-server.exe&#34;</span>
+</span></span><span class="line"><span class="cl"><span class="nv">$model</span> <span class="p">=</span> <span class="s2">&#34;</span><span class="nv">$env:USERPROFILE</span><span class="s2">\models\Qwen4-35B-A3B-Q4_K_M-00001-of-00003.gguf&#34;</span>
+</span></span><span class="line"><span class="cl"><span class="nv">$arguments</span> <span class="p">=</span> <span class="s2">&#34;-m </span><span class="se">`&#34;</span><span class="nv">$model</span><span class="se">`&#34;</span><span class="s2"> --alias local -ngl all -fa on -c 32768 --jinja --host 127.0.0.1 --port 8090 --temp 1.0 --top-p 0.95 --top-k 20 --min-p 0 --n-cpu-moe 20 --sleep-idle-seconds 600&#34;</span>
+</span></span><span class="line"><span class="cl"><span class="nv">$action</span> <span class="p">=</span> <span class="nb">New-ScheduledTaskAction</span> <span class="n">-Execute</span> <span class="nv">$exe</span> <span class="n">-Argument</span> <span class="nv">$arguments</span>
+</span></span><span class="line"><span class="cl"><span class="nv">$trigger</span> <span class="p">=</span> <span class="nb">New-ScheduledTaskTrigger</span> <span class="n">-AtLogOn</span>
+</span></span><span class="line"><span class="cl"><span class="nv">$settings</span> <span class="p">=</span> <span class="nb">New-ScheduledTaskSettingsSet</span> <span class="n">-Hidden</span>
+</span></span><span class="line"><span class="cl"><span class="nv">$principal</span> <span class="p">=</span> <span class="nb">New-ScheduledTaskPrincipal</span> <span class="n">-UserId</span> <span class="nv">$env:USERNAME</span> <span class="n">-LogonType</span> <span class="n">Interactive</span> <span class="n">-RunLevel</span> <span class="n">Limited</span>
+</span></span><span class="line"><span class="cl"><span class="nb">Register-ScheduledTask</span> <span class="n">-TaskName</span> <span class="s2">&#34;llama-server&#34;</span> <span class="n">-Action</span> <span class="nv">$action</span> <span class="n">-Trigger</span> <span class="nv">$trigger</span> <span class="n">-Settings</span> <span class="nv">$settings</span> <span class="n">-Principal</span> <span class="nv">$principal</span>
+</span></span></code></pre></div><p>The quotes around the model path keep a username with a space as one argument.</p>
+<p>To change settings, unregister the task, edit the command, and register it again.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-powershell" data-lang="powershell"><span class="line"><span class="cl"><span class="nb">Unregister-ScheduledTask</span> <span class="n">-TaskName</span> <span class="s2">&#34;llama-server&#34;</span> <span class="n">-Confirm:</span><span class="vm">$false</span>
+</span></span></code></pre></div><p>If the server does not start, open Task Scheduler, find <code>llama-server</code>, and check the Last Run Result.</p>
+<h2 id="8-use-it">8. Use it</h2>
+<p>On any of these systems, any tool that speaks the OpenAI API can use <code>http://127.0.0.1:8090/v1</code> with model name <code>local</code>. The model is there after login and costs no tokens.</p>
+<p>For simple tasks, an optional last step is <a href="https://bot-widget.com/">Bot Widget</a>, a tiny animated desktop face for your own AI bot.</p>
+
+</div>
+
+<div class="content">
+  
+  <span class="post-meta">
+    
+      <a href="/tags/local-llm">#local-llm</a>&nbsp;
+    
+      <a href="/tags/llama.cpp">#llama.cpp</a>&nbsp;
+    
+  </span>
+  <br>
+  <br>
+
+
+  <div id="disqus_thread"></div>
+<script type="application/javascript">
+    window.disqus_config = function () {
+    
+    
+    
+    };
+    (function() {
+        if (["localhost", "127.0.0.1"].indexOf(window.location.hostname) != -1) {
+            document.getElementById('disqus_thread').innerHTML = 'Disqus comments not available by default when the website is previewed locally.';
+            return;
+        }
+        var d = document, s = d.createElement('script'); s.async = true;
+        s.src = '//' + "menziess" + '.disqus.com/embed.js';
+        s.setAttribute('data-timestamp', +new Date());
+        (d.head || d.body).appendChild(s);
+    })();
+</script>
+<noscript>Please enable JavaScript to view the <a href="https://disqus.com/?ref_noscript">comments powered by Disqus.</a></noscript>
+<a href="https://disqus.com" class="dsq-brlink">comments powered by <span class="logo-disqus">Disqus</span></a>
+
+  
+
+</div>
+
+
+        </div>
+      </div>
+    </div>
+    
+  </div>
+
+  <div class="sub-footer">
+  <div class="container">
+    <div class="row">
+      <div class="col-12">
+
+        <div class="employer">
+  
+  <a href="https://www.thenextgen.nl/contact?ref=https://menziess.github.io">
+    <img src="/images/logo/thenextgen.png" alt="thenextgen">
+  </a>
+</div>
+
+
+        <div class="sub-footer-inner">
+          <ul>
+            <li class="zerostatic"><a href="https://github.com/menziess/">github</a></li>
+            <li class="zerostatic"><a href="https://www.linkedin.com/in/stefanschenk/">linkedin</a></li>
+            <li class="zerostatic"><a href="https://paypal.me/menziess/">help me stay awake! ☕️</a></li>
+            <li class="zerostatic">
+              <a href="/images/logo/bitcoin-receive-address.png#bc1qvn6y4htrzqjsk9ncdgx4km73kes7khkqldesxy">
+                <img src="/images/logo/bitcoin.png"
+                     alt="Bitcoin"
+                     width="20px"
+                     style="padding-bottom: 2px">
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+  <script>
+    document.querySelectorAll(".content table").forEach(function (table) {
+      var wrap = document.createElement("div");
+      wrap.className = "table-scroll";
+      table.before(wrap);
+      wrap.appendChild(table);
+    });
+
+    function paintOverscroll() {
+      var root = document.documentElement;
+      var styles = getComputedStyle(root);
+      var scrollable = root.scrollHeight > window.innerHeight + 1;
+      var atBottom = scrollable && window.scrollY + window.innerHeight >= root.scrollHeight - 2;
+      root.style.backgroundColor = styles.getPropertyValue(atBottom ? "--footer-bg" : "--page-bg").trim();
+    }
+    paintOverscroll();
+    addEventListener("scroll", paintOverscroll, { passive: true });
+    addEventListener("resize", paintOverscroll);
+  </script>
+
+  
+
+  
+  
+
+  
+  <script type="text/javascript" src="/js/scripts.min.302a6fc365d5139fb98cf60bdb8f715d96257ea189161d36c190ccfa8182e569.js"></script>
+  
+
+</body>
+
+</html>
