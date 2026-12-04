@@ -365,12 +365,16 @@
 <h2 id="download">Download</h2>
 <p>You need about 40 GB of free disk.</p>
 <p>Download the three <code>Q4_K_M</code> files into <code>~/models</code>.</p>
+<div class="os-section" data-os="macos linux">
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">mkdir -p ~/models <span class="o">&amp;&amp;</span> <span class="nb">cd</span> ~/models
 </span></span><span class="line"><span class="cl"><span class="k">for</span> i in <span class="m">1</span> <span class="m">2</span> 3<span class="p">;</span> <span class="k">do</span>
 </span></span><span class="line"><span class="cl">  curl -L -C - -O <span class="se">\
 </span></span></span><span class="line"><span class="cl"><span class="se"></span>    https://huggingface.co/ggml-org/Qwen4-35B-A3B-GGUF/resolve/main/Qwen4-35B-A3B-Q4_K_M-0000<span class="nv">$i</span>-of-00003.gguf
 </span></span><span class="line"><span class="cl"><span class="k">done</span>
-</span></span></code></pre></div><p>The three files are about 33 GB. The <code>-C -</code> flag resumes an interrupted download. When <code>-m</code> points at the first file, llama.cpp loads the other splits.</p>
+</span></span></code></pre></div>
+</div>
+
+<p>The three files are about 33 GB. The <code>-C -</code> flag resumes an interrupted download. When <code>-m</code> points at the first file, llama.cpp loads the other splits.</p>
 <div class="os-section" data-os="windows">
 <p>Windows needs <code>curl.exe</code> because <code>curl</code> is a PowerShell alias. The loop below downloads the same three files.</p>
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-powershell" data-lang="powershell"><span class="line"><span class="cl"><span class="nb">New-Item</span> <span class="n">-ItemType</span> <span class="n">Directory</span> <span class="n">-Path</span> <span class="s2">&#34;</span><span class="nv">$HOME</span><span class="s2">\models&#34;</span> <span class="n">-Force</span> <span class="p">|</span> <span class="nb">Out-Null</span>
@@ -383,17 +387,28 @@
 
 <h2 id="serve">Serve</h2>
 <p>Start an OpenAI-compatible server on <code>127.0.0.1:8090</code>.</p>
+<div class="os-section" data-os="macos linux">
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">llama-server -m ~/models/Qwen4-35B-A3B-Q4_K_M-00001-of-00003.gguf --alias <span class="nb">local</span> <span class="se">\
 </span></span></span><span class="line"><span class="cl"><span class="se"></span>  -ngl all -fa on -c <span class="m">32768</span> --jinja --host 127.0.0.1 --port <span class="m">8090</span> <span class="se">\
 </span></span></span><span class="line"><span class="cl"><span class="se"></span>  --temp 1.0 --top-p 0.95 --top-k <span class="m">20</span> --min-p <span class="m">0</span>
-</span></span></code></pre></div><p>The <code>--alias local</code> flag is the model name clients send in their requests. The <code>-c</code> flag sets the context size. A larger value uses more memory. Thinking is on by default. A request can lower it with <code>&quot;reasoning_effort&quot;: &quot;low&quot;</code>.</p>
+</span></span></code></pre></div>
+</div>
+
+<p>The <code>--alias local</code> flag is the model name clients send in their requests. The <code>-c</code> flag sets the context size. A larger value uses more memory. Thinking is on by default. A request can lower it with <code>&quot;reasoning_effort&quot;: &quot;low&quot;</code>.</p>
 <div class="os-section" data-os="linux windows">
-<p>Add <code>--n-cpu-moe 20</code> as a starting point for a 16 GB card. Tune it from there.</p>
+Add <code>--n-cpu-moe 20</code> as a starting point for a 16 GB card. Tune it from there.
+</div>
+
+<div class="os-section" data-os="linux">
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">llama-server -m ~/models/Qwen4-35B-A3B-Q4_K_M-00001-of-00003.gguf --alias <span class="nb">local</span> <span class="se">\
 </span></span></span><span class="line"><span class="cl"><span class="se"></span>  -ngl all -fa on -c <span class="m">32768</span> --jinja --host 127.0.0.1 --port <span class="m">8090</span> <span class="se">\
 </span></span></span><span class="line"><span class="cl"><span class="se"></span>  --temp 1.0 --top-p 0.95 --top-k <span class="m">20</span> --min-p <span class="m">0</span> <span class="se">\
 </span></span></span><span class="line"><span class="cl"><span class="se"></span>  --n-cpu-moe <span class="m">20</span>
-</span></span></code></pre></div><blockquote>
+</span></span></code></pre></div>
+</div>
+
+<div class="os-section" data-os="linux windows">
+<blockquote>
 <p><strong>Note:</strong> Keep expert weights for 20 layers in system RAM with this flag. Lower N keeps more experts on the GPU and is faster. Raise N if the server runs out of VRAM. Twenty is a starting value to tune.</p>
 </blockquote>
 
@@ -410,11 +425,15 @@
 
 <h2 id="check">Check</h2>
 <p>Confirm the server with a health call and one chat request.</p>
+<div class="os-section" data-os="macos linux">
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">curl -s 127.0.0.1:8090/health
 </span></span><span class="line"><span class="cl">curl -s 127.0.0.1:8090/v1/chat/completions <span class="se">\
 </span></span></span><span class="line"><span class="cl"><span class="se"></span>  -H <span class="s1">&#39;Content-Type: application/json&#39;</span> <span class="se">\
 </span></span></span><span class="line"><span class="cl"><span class="se"></span>  -d <span class="s1">&#39;{&#34;model&#34;:&#34;local&#34;,&#34;messages&#34;:[{&#34;role&#34;:&#34;user&#34;,&#34;content&#34;:&#34;Say hi&#34;}]}&#39;</span>
-</span></span></code></pre></div><p>The first command should print <code>{&quot;status&quot;:&quot;ok&quot;}</code>. The second should return a short reply. A 32 GB Mac answers at about 30 tokens per second.</p>
+</span></span></code></pre></div>
+</div>
+
+<p>The first command should print <code>{&quot;status&quot;:&quot;ok&quot;}</code>. The second should return a short reply. A 32 GB Mac answers at about 30 tokens per second.</p>
 <div class="os-section" data-os="windows">
 <p>PowerShell can strip quotes in <code>curl.exe</code> arguments, so this step uses <code>Invoke-RestMethod</code>.</p>
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-powershell" data-lang="powershell"><span class="line"><span class="cl"><span class="nb">Invoke-RestMethod</span> <span class="s1">&#39;http://127.0.0.1:8090/health&#39;</span>
